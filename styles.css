@@ -1,0 +1,487 @@
+* {
+  padding: 0; 
+  margin: 0;
+}
+
+body {
+  font-family: "DM Mono", monospace;
+  color: black;
+  overflow-y: hidden; 
+}
+
+.content {
+  padding: 1rem;
+}
+
+h1 {
+  position: absolute;
+  font-size: 1.5rem;
+  font-weight: normal;
+  padding: 0.25rem 0.5rem;
+}
+
+.letter-container {
+  display: flex;
+  height: calc(100vh - 2rem);
+}
+
+.letter {
+  /* border: lightgray 1px dashed; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+/* ---------- PIXEL G ---------- */
+
+.g-one {
+  width: 14rem;
+  height: 20rem;
+  position: relative;
+}
+
+.square {
+  background-color: black;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  transition: 1s linear;
+  position: absolute;
+}
+
+.square:hover {
+  border-radius: 0%;
+  transform: rotate(360deg);
+  background-color: orangered;
+}
+
+.one-five {
+  top: 0;
+  left: 10rem;
+}
+
+.two-two {
+  top: 2rem;
+  left: 4rem;
+}
+
+.two-three {
+  top: 2rem;
+  left: 6rem;
+}
+
+.two-four {
+  top: 2rem;
+  left: 8rem;
+}
+
+.three-one {
+  top: 4rem;
+  left: 2rem;
+}
+
+.three-five {
+  top: 4rem;
+  left: 10rem;
+}
+
+.four-one {
+  top: 6rem;
+  left: 2rem;
+}
+
+.four-five {
+  top: 6rem;
+  left: 10rem;
+}
+
+.five-two {
+  top: 8rem;
+  left: 4rem;
+}
+
+.five-three {
+  top: 8rem;
+  left: 6rem;
+}
+
+.five-four {
+  top: 8rem;
+  left: 8rem;
+}
+
+.six-one {
+  top: 10rem;
+  left: 2rem;
+}
+
+.seven-two {
+  top: 12rem;
+  left: 4rem;
+}
+
+.seven-three {
+  top: 12rem;
+  left: 6rem;
+}
+
+.seven-four {
+  top: 12rem;
+  left: 8rem;
+}
+
+.eight-five {
+  top: 14rem;
+  left: 10rem;
+}
+
+.nine-one {
+  top: 16rem;
+  left: 2rem;
+}
+
+.nine-five {
+  top: 16rem;
+  left: 10rem;
+}
+
+.ten-two {
+  top: 18rem;
+  left: 4rem;
+}
+
+.ten-three {
+  top: 18rem;
+  left: 6rem;
+}
+
+.ten-four {
+  top: 18rem;
+  left: 8rem;
+}
+
+/* ---------- CIRCLE G ---------- */
+
+.g-two {
+  width: 20rem;
+  height: 16rem;
+  transition: 300ms ease-in-out;
+  transform-origin: center; 
+}
+
+.outer-circle {
+  background-color: black; 
+  width: 16rem;
+  height: 16rem;
+  border-radius: 50%;
+}
+
+.inner-circle {
+  position: relative;
+  top: 4rem;
+  left: 4rem;
+  background-color: white;
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+}
+
+.horizontal-line {
+  position: relative;
+  width: 8rem;
+  height: 4rem;
+  top: -4rem;
+  left: 4rem;
+  background-color: black;
+}
+
+.vertical-line {
+  position: relative;
+  width: 4rem;
+  height: 16rem;
+  top: -16rem;
+  left: 16rem;
+  background-color: black;
+}
+
+.subtract {
+  position: relative;
+  width: 12rem;
+  height: 4rem;
+  top: -28rem;
+  left: 8rem;
+  background-color: white;
+  transition: 750ms ease-in-out;
+}
+
+.g-two:hover {
+  transform: rotate(90deg);
+}
+
+.g-two:hover .subtract {
+  transition-delay: 300ms;
+  transform: translateX(12rem);
+}
+
+/* ---------- OPACITY G ---------- */
+
+.g-three {
+  height: 20rem;
+}
+
+.magenta {
+  background-color: magenta;
+  opacity: 0.5;
+  transition: 200ms;
+}
+
+.magenta:hover, .yellow:hover, .cyan:hover {
+  opacity: 1;
+  transform: scale(1.5);
+}
+
+.yellow {
+  background-color: yellow;
+  opacity: 0.5;
+  transition: 200ms;
+}
+
+.cyan {
+  background-color: cyan;
+  opacity: 0.5;
+  transition: 200ms;
+}
+
+.ear {
+  position: relative;
+  width: 5rem;
+  height: 5rem;
+  top: -10rem;
+  left: 5rem;
+}
+
+.head {
+  width: 10rem;
+  height: 10rem;
+  border-radius: 50%;
+}
+
+.subtract-head {
+  position: relative;
+  width: 2rem;
+  height: 4rem;
+  top: 3rem;
+  left: 4rem;
+  border-radius: 1rem;
+}
+
+.neck, .loop {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+}
+
+.neck {
+  position: relative;
+  top: -7.75rem;
+}
+
+.loop {
+  position: relative;
+  top: -11.75rem;
+  left: 4rem;
+}
+
+.connector-top {
+  position: relative;
+  top: -5rem;
+  left: 3rem;
+  width: 3rem;
+  height: 2.75rem;
+}
+
+.connector {
+  position: relative;
+  top: -9.75rem;
+  left: 3rem;
+  width: 4rem;
+  height: 2rem;
+}
+
+.subtract-neck {
+  position: relative;
+  width: 4rem;
+  height: 2rem;
+  top: -19.75rem;
+  left: 3rem;
+  border-radius: 1rem;
+}
+
+.subtract-loop {
+  position: relative;
+  width: 4rem;
+  height: 2rem;
+  top: -17.75rem;
+  left: 3rem;
+  border-radius: 1rem;
+}
+
+/* ---------- G CARD ---------- */
+
+.card {
+  position: relative;
+  width: 250px;
+  height: 400px;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  backface-visibility: hidden;
+  transition: 400ms ease-in-out;
+  border: 1px solid black;
+  background-color: white;
+  border-radius: 1rem;
+  gap: 4rem;
+}
+
+.card-back {
+  transform: rotateY(180deg);
+}
+
+.card-back p {
+  font-size: 1.125rem;
+}
+
+.row {
+  display: flex;
+}
+
+.pixel {
+  width: 1.75rem;
+  height: 1.75rem;
+  background-color: black;
+}
+
+.pixel.blank {
+  opacity: 0;
+}
+
+.card-top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card:hover .card-back {
+  transform: rotateY(0deg);
+}
+
+.card:hover .card-front {
+  transform: rotateY(-180deg);
+}
+
+.card-back .large-text .row > .pixel {
+  background-color: orangered;
+}
+
+/* ---------- G CUBED ---------- */
+.container {
+  width: 400px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  perspective: 800px;
+}
+
+.g-five {
+  position: relative; 
+  width: 200px;
+  height: 200px; 
+  transform-style: preserve-3d;
+  animation: cubeRotate 12s linear infinite;
+}
+
+.g-five:hover {
+  animation-play-state: paused;
+}
+
+@keyframes cubeRotate {
+  0% {
+    transform: rotateY(0deg) rotateX(0deg);
+  }
+  25% {
+    transform: rotateY(-180deg) rotateX(-90deg);
+  }
+  50% {
+    transform: rotateY(-390deg) rotateX(-200deg);
+  }
+  75% {
+    transform: rotateY(-560deg) rotateX(-120deg);
+  }
+  100% {
+    transform: rotateY(-720deg) rotateX(0deg);
+  }
+}
+
+.g-five > div {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0.8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: white solid 2px;
+}
+
+.front {
+  background-color: #FF6C4D;
+  transform: translateZ(100px);
+}
+
+.back {
+  background-color: #FED966;
+  transform: rotateY(180deg) translateZ(100px);
+}
+
+.left {
+  background-color: #DDE379;
+  transform: rotateY(-90deg) translateZ(100px);
+}
+
+.right {
+  background-color: #539383;
+  transform: rotateY(90deg) translateZ(100px);
+}
+
+.top {
+  background-color: #4684FB;
+  transform: rotateX(90deg) translateZ(100px);
+}
+
+.bottom {
+  background-color: #F6C2FC;
+  transform: rotateX(-90deg) translateZ(100px);
+}
+
+p {
+  font-size: 8rem;
+  color: black;
+  text-align: center;
+}
