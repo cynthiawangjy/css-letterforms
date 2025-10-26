@@ -236,7 +236,7 @@ h1 {
   transition: 200ms;
 }
 
-.magenta:hover, .yellow:hover, .cyan:hover {
+.g-three .magenta:hover, .g-three .yellow:hover, .g-three .cyan:hover {
   opacity: 1;
   transform: scale(1.5);
 }
